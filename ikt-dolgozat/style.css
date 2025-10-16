@@ -1,0 +1,47 @@
+
+
+
+
+main {
+    background-color: antiquewhite;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-areas: 
+    "h h"
+    "n n"
+    "as ar"
+    "f f"
+    ;
+}
+
+
+
+header {
+    grid-area: h;
+}
+
+nav {
+    grid-area: n;
+}
+
+aside {
+    grid-area: as;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    border: solid black;
+}
+
+article {
+    grid-area: ar;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+footer {
+    grid-area: f;
+}
+
+
+img {
+    width: 100%;
+}
