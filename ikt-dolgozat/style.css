@@ -12,22 +12,33 @@ main {
     "as ar"
     "f f"
     ;
+    gap: 10px;
 }
 
 
 
 header {
     grid-area: h;
+    color: green;
+    font-weight: bold;
+    padding: 10px;
 }
 
 nav {
     grid-area: n;
+    background-color: green;
+    color: rgb(2, 179, 2);
+}
+
+a {
+    color: rgb(118, 209, 118);
+    text-decoration: none;
 }
 
 aside {
     grid-area: as;
     grid-template-rows: 1fr 1fr 1fr 1fr;
-    border: solid black;
+    border: black;
 }
 
 article {
@@ -35,13 +46,37 @@ article {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
+    margin: 20px;
+}
+
+article h2 {
+    background-color: gray;
+}
+
+.article {
+    border: solid black;
+    padding: 5px;
 }
 
 footer {
     grid-area: f;
 }
 
+p {
+    font-size:  10px; ;
+}
 
 img {
     width: 100%;
+    border: solid black;
+}
+
+article img {
+    width: 90%;
+    margin: 10px;
+    padding: 3px;
+}
+
+@media screen and (max-width:600px){
+    main {}
 }
